@@ -1,197 +1,329 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>The World and Its Inhabitants</span></h1><h3><span>A Field Guide to the Corrupted Domain</span></h3><blockquote><p><em><span>The system was not empty. It was occupied.</span></em></p></blockquote><h2><span>I. The Domain</span></h2><p><span>Welcome to the corrupted domain.</span></p><p><span>This is a world of hostile structures, unstable energy, and entities that do not intend to let you leave. Survival is not a matter of simply moving and shooting. Every wave demands adaptation. Every fragment collected brings you closer to greater power, and every upgrade changes the possibilities of the next encounter.</span></p><p><span>The environment is built around a simple cycle:</span></p><ul><li><p><span>Destroy corrupted blocks.</span></p></li><li><p><span>Collect code fragments.</span></p></li><li><p><span>Build energy.</span></p></li><li><p><span>Trigger Chaos Mode.</span></p></li><li><p><span>Survive increasingly dangerous waves.</span></p></li><li><p><span>Choose upgrades and prepare for what comes next.</span></p></li></ul><p><span>There is no promise that the next encounter will be easier.</span></p><p><span>Only another opportunity to survive.</span></p><h2><span>II. The Inhabitants</span></h2><p><span>The domain contains several forms of hostile entities. Some pursue directly. Others attack from a distance, manipulate positioning, or create additional threats.</span></p><h3><span>1. Standard Enemy</span></h3><p><span>The basic hostile presence of the domain.</span></p><p><span>Do not mistake simplicity for harmlessness. Standard enemies establish the pressure of a wave and become dangerous when encountered alongside more specialized threats.</span></p><h3><span>2. Hunter</span></h3><p><span>A more aggressive pursuer.</span></p><p><span>Hunters make positioning important. Staying in one place for too long is rarely a good strategy when something is actively trying to close the distance.</span></p><h3><span>3. Swarm Node</span></h3><p><span>A threat associated with numbers and pressure.</span></p><p><span>The Swarm Node represents a different kind of encounter: the danger is not necessarily one powerful opponent, but the accumulation of hostile entities.</span></p><h3><span>4. Phantom</span></h3><p><span>An unpredictable presence.</span></p><p><span>The Phantom adds another layer of uncertainty to combat. It is one of the domain's specialized enemy types, demanding awareness beyond simply tracking the nearest target.</span></p><h3><span>5. Berserker</span></h3><p><span>A hostile entity built around aggression.</span></p><p><span>The Berserker brings a more direct form of pressure to an encounter. Hesitation and poor positioning can become expensive.</span></p><h3><span>6. Teleporter</span></h3><p><span>An enemy that challenges the player's sense of distance and positioning.</span></p><p><span>When an opponent can reposition, a safe-looking battlefield can change quickly.</span></p><h3><span>7. Shield Drone</span></h3><p><span>Not every threat is defined by direct damage.</span></p><p><span>The Shield Drone introduces defensive pressure into combat, making target selection and battlefield awareness important.</span></p><h3><span>8. Splitter</span></h3><p><span>An enemy whose defining characteristic is the possibility of becoming more than one problem.</span></p><p><span>The Splitter makes encounters less predictable and rewards players who can adapt as the battlefield changes.</span></p><h3><span>9. Sniper</span></h3><p><span>A ranged threat.</span></p><p><span>The Sniper changes how the player must approach an encounter. Staying aware of distance and movement becomes essential when danger can come from beyond immediate melee range.</span></p><div><hr></div><h2><span>III. The Architects of Destruction</span></h2><p><span>Some encounters are not ordinary waves.</span></p><p><span>They are examinations of everything the player has learned.</span></p><h3><span>The Architect</span></h3><p><span>The Architect is one of the domain's major bosses.</span></p><p><span>Its presence marks a shift from ordinary survival into a more demanding encounter. The player must bring together movement, weapon choice, upgrades, and combat awareness.</span></p><p><span>The Architect is not merely another enemy to eliminate. It is a milestone in the game's progression.</span></p><h3><span>The Prism</span></h3><p><span>The Prism stands among the domain's major threats.</span></p><p><span>A boss encounter is where the systems of the game meet: combat, movement, weapon behavior, survival decisions, and the player's ability to respond under pressure.</span></p><p><span>The Prism belongs to that upper tier of encounters where preparation matters, but execution matters just as much.</span></p><div><hr></div><h2><span>IV. The Arsenal</span></h2><p><span>Survival requires more than courage. It requires the right tools.</span></p><p><span>The domain offers five primary weapons, each contributing a different combat identity.</span></p>
-Weapon | Combat identity
--- | --
-Plasma Bolt | Direct projectile combat
-Void Spread | Spread-based attacks
-Chain Zap | Chaining electrical attacks
-Null Beam | Beam-based offense
-Chaos Bomb | Explosive area pressure
+# THE WORLD AND ITS INHABITANTS
+## Chronicles from a Kingdom That Refused to Die
 
-<p><span>The arsenal is designed around variety rather than a single universal answer. The player's choices, upgrades, and available synergies influence how each run develops.</span></p><p><span>A weapon is not just a damage number.</span></p><p><span>It is a way of approaching the battlefield.</span></p><div><hr></div><h2><span>V. The Power Within</span></h2><p><span>The player is not limited to the weapons they begin with.</span></p><p><span>The progression system includes:</span></p><ul><li><p><span>Perks and perk evolutions</span></p></li><li><p><span>Perk synergies</span></p></li><li><p><span>Permanent upgrades</span></p></li><li><p><span>Meta shards</span></p></li><li><p><span>Achievements</span></p></li><li><p><span>Daily seeded runs</span></p></li></ul><p><span>These systems give survival a longer arc. Individual runs become part of a larger progression, while daily seeded runs provide a repeatable challenge.</span></p><p><span>The game also includes local records and share codes. Share codes are tamper-evident, not cheat-proof, and progression is stored locally rather than on a global server.</span></p><div><hr></div><h2><span>VI. The Command Console</span></h2><p><span>The domain has another layer for those willing to look beneath the surface.</span></p><p><span>The game includes </span><strong><span>44 console commands</span></strong><span>.</span></p><p><span>The console is not simply a decorative interface. It provides a direct way to interact with game systems and inspect or alter supported gameplay behavior.</span></p><p><span>There is one important distinction: activating cheats flags a run and excludes it from scores and progression.</span></p><p><span>The rules are not hidden.</span></p><p><span>The consequences are part of the system.</span></p><div><hr></div><h2><span>VII. A Note from the Archive</span></h2><p><span>This field guide uses narrative language to describe the game's entities and systems. It does not introduce undocumented enemy abilities, hidden lore, or fictional mechanics as established game facts.</span></p><p><span>The actual world is defined by the code, the implemented behavior, and the experience of playing it.</span></p><p><span>That distinction matters.</span></p><p><span>The domain may be described like a legend, but it was constructed through engineering.</span></p><div><hr></div><blockquote><p><em><span>Five weapons. Nine enemy types. Two major bosses. Countless encounters.</span></em></p><p><em><span>The domain does not care how you arrived.</span></em></p><p><em><span>It only cares whether you can survive.</span></em></p></blockquote><p><strong><span>Next archive:</span></strong><span> </span><a href="Weapons-and-Combat"><span>Weapons and Combat</span></a><span> — a closer examination of the arsenal, combat systems, and the decisions that separate survival from defeat.</span></p><!--EndFragment-->
-</body>
-</html># The World and Its Inhabitants
-### A Field Guide to the Corrupted Domain
-
-> *The system was not empty. It was occupied.*
-
-## I. The Domain
-
-Welcome to the corrupted domain.
-
-This is a world of hostile structures, unstable energy, and entities that do not intend to let you leave. Survival is not a matter of simply moving and shooting. Every wave demands adaptation. Every fragment collected brings you closer to greater power, and every upgrade changes the possibilities of the next encounter.
-
-The environment is built around a simple cycle:
-
-- Destroy corrupted blocks.
-- Collect code fragments.
-- Build energy.
-- Trigger Chaos Mode.
-- Survive increasingly dangerous waves.
-- Choose upgrades and prepare for what comes next.
-
-There is no promise that the next encounter will be easier.
-
-Only another opportunity to survive.
-
-## II. The Inhabitants
-
-The domain contains several forms of hostile entities. Some pursue directly. Others attack from a distance, manipulate positioning, or create additional threats.
-
-### 1. Standard Enemy
-
-The basic hostile presence of the domain.
-
-Do not mistake simplicity for harmlessness. Standard enemies establish the pressure of a wave and become dangerous when encountered alongside more specialized threats.
-
-### 2. Hunter
-
-A more aggressive pursuer.
-
-Hunters make positioning important. Staying in one place for too long is rarely a good strategy when something is actively trying to close the distance.
-
-### 3. Swarm Node
-
-A threat associated with numbers and pressure.
-
-The Swarm Node represents a different kind of encounter: the danger is not necessarily one powerful opponent, but the accumulation of hostile entities.
-
-### 4. Phantom
-
-An unpredictable presence.
-
-The Phantom adds another layer of uncertainty to combat. It is one of the domain's specialized enemy types, demanding awareness beyond simply tracking the nearest target.
-
-### 5. Berserker
-
-A hostile entity built around aggression.
-
-The Berserker brings a more direct form of pressure to an encounter. Hesitation and poor positioning can become expensive.
-
-### 6. Teleporter
-
-An enemy that challenges the player's sense of distance and positioning.
-
-When an opponent can reposition, a safe-looking battlefield can change quickly.
-
-### 7. Shield Drone
-
-Not every threat is defined by direct damage.
-
-The Shield Drone introduces defensive pressure into combat, making target selection and battlefield awareness important.
-
-### 8. Splitter
-
-An enemy whose defining characteristic is the possibility of becoming more than one problem.
-
-The Splitter makes encounters less predictable and rewards players who can adapt as the battlefield changes.
-
-### 9. Sniper
-
-A ranged threat.
-
-The Sniper changes how the player must approach an encounter. Staying aware of distance and movement becomes essential when danger can come from beyond immediate melee range.
+*An account of the world, its creatures, and the forces that stand between the player and survival.*
 
 ---
 
-## III. The Architects of Destruction
+> "Every kingdom has its monsters. Some kingdoms are unfortunate enough to have been built by one."
 
-Some encounters are not ordinary waves.
+## I. BEFORE THE FIRST WAVE
 
-They are examinations of everything the player has learned.
+There is a place beyond the familiar boundaries of ordinary games.
 
-### The Architect
+No welcoming landscapes. No peaceful villages. No ancient prophecy promising that everything will eventually be fine.
 
-The Architect is one of the domain's major bosses.
+There is only the Domain.
 
-Its presence marks a shift from ordinary survival into a more demanding encounter. The player must bring together movement, weapon choice, upgrades, and combat awareness.
+A corrupted world of hostile entities, broken structures, unstable energy, and an endless succession of things that want you dead.
 
-The Architect is not merely another enemy to eliminate. It is a milestone in the game's progression.
+Here, survival is not granted. It is negotiated, one encounter at a time.
 
-### The Prism
+The ground is contested territory. Every corrupted block is an opportunity. Every fragment is a resource. Every wave is another attempt by the Domain to erase the one thing that refuses to disappear.
 
-The Prism stands among the domain's major threats.
+You enter with little.
 
-A boss encounter is where the systems of the game meet: combat, movement, weapon behavior, survival decisions, and the player's ability to respond under pressure.
+You are expected to leave with nothing.
 
-The Prism belongs to that upper tier of encounters where preparation matters, but execution matters just as much.
+And yet, somehow, you keep going.
+
+## II. THE THINGS THAT LIVE HERE
+
+The Domain did not become dangerous because of a single monster. Its danger comes from an entire ecosystem of hostility.
+
+Some come for you. Some overwhelm you. Some change the conditions of the battlefield itself.
+
+They have different forms, different behaviors, and different demands on the player.
+
+### The First Wave — The Standard Enemy
+
+Every nightmare has an introduction.
+
+The Standard Enemy is the familiar face of the Domain's hostility. It establishes the rhythm of combat, the pressure of numbers, and the basic truth of this world:
+
+You cannot afford to ignore what is coming toward you.
+
+But familiarity is a dangerous comfort. The Standard Enemy does not need to be extraordinary to become a problem. It only needs company.
+
+### The Pursuer — The Hunter
+
+Some creatures wait.
+
+Others come looking.
+
+The Hunter belongs to the second kind.
+
+Its presence changes the meaning of distance. The player is no longer simply navigating an arena; they are being pursued through it.
+
+A battlefield that once seemed manageable begins to feel smaller.
+
+### The Collective — The Swarm Node
+
+One enemy is a problem.
+
+A growing number of enemies is a crisis.
+
+The Swarm Node represents the pressure of numbers, turning the battlefield into something that demands constant attention.
+
+The danger is no longer concentrated in one direction. It becomes a problem of space, movement, and survival.
+
+### The Uncertain — The Phantom
+
+Not every threat announces itself in the same way.
+
+The Phantom introduces another kind of uncertainty into the Domain. It is a specialized enemy, one that makes awareness and adaptation important.
+
+In a world already determined to overwhelm you, uncertainty is an enemy of its own.
+
+### The Violent — The Berserker
+
+There are creatures that threaten you.
+
+And then there are creatures that make aggression their defining presence.
+
+The Berserker brings that intensity into the encounter. It reminds the player that surviving a wave is not simply about having enough firepower. It is also about making decisions before the battlefield decides for you.
+
+### The Displacement — The Teleporter
+
+The player learns the battlefield.
+
+The player develops a sense of distance.
+
+The player begins to believe that a position is safe.
+
+Then comes the Teleporter.
+
+An enemy capable of repositioning challenges the player's assumptions about where danger is supposed to be. The battlefield becomes less predictable, and awareness becomes more valuable than habit.
+
+### The Guardian — The Shield Drone
+
+Not every enemy needs to be the strongest thing in the room.
+
+Some threats change the strength of everything around them.
+
+The Shield Drone brings defensive pressure into the encounter, forcing the player to think beyond whichever target happens to be closest.
+
+Sometimes, the greatest obstacle is not the enemy attacking you.
+
+It is the enemy making everyone else harder to defeat.
+
+### The Division — The Splitter
+
+Some problems disappear when defeated.
+
+Others become more complicated.
+
+The Splitter introduces the possibility of multiplication into the encounter. Its presence challenges the player's ability to respond as the battlefield changes.
+
+The lesson is simple:
+
+Never assume that the end of an enemy is necessarily the end of the problem.
+
+### The Distant Executioner — The Sniper
+
+The most immediate threat is not always the most dangerous one.
+
+The Sniper makes distance matter. It introduces ranged pressure into the battlefield and demands that the player remain aware of more than what is directly in front of them.
+
+There is no universal safe direction.
+
+There is only movement, awareness, and the next decision.
 
 ---
 
-## IV. The Arsenal
+## III. THE TWO WHO STAND ABOVE THE WAVES
 
-Survival requires more than courage. It requires the right tools.
+The ordinary inhabitants of the Domain test survival.
 
-The domain offers five primary weapons, each contributing a different combat identity.
+The bosses test everything else.
 
-| Weapon | Combat identity |
-|---|---|
-| **Plasma Bolt** | Direct projectile combat |
-| **Void Spread** | Spread-based attacks |
-| **Chain Zap** | Chaining electrical attacks |
-| **Null Beam** | Beam-based offense |
-| **Chaos Bomb** | Explosive area pressure |
+### THE ARCHITECT
+*The First Great Examination*
 
-The arsenal is designed around variety rather than a single universal answer. The player's choices, upgrades, and available synergies influence how each run develops.
+The Architect is not another face in the crowd.
 
-A weapon is not just a damage number.
+It is a major encounter, a point where the player must bring together everything learned from the waves that came before.
 
-It is a way of approaching the battlefield.
+Movement. Weapons. Upgrades. Timing. Adaptation.
 
----
+The Architect represents a change in scale.
 
-## V. The Power Within
+Until now, survival has been about enduring the Domain.
 
-The player is not limited to the weapons they begin with.
+Now, the player must prove that endurance has taught them something.
 
-The progression system includes:
+### THE PRISM
+*The Other Great Examination*
 
-- Perks and perk evolutions
-- Perk synergies
-- Permanent upgrades
-- Meta shards
-- Achievements
-- Daily seeded runs
+And then there is the Prism.
 
-These systems give survival a longer arc. Individual runs become part of a larger progression, while daily seeded runs provide a repeatable challenge.
+The Domain has many ways to challenge its intruders, but its major encounters are where the complete design of the game comes together.
 
-The game also includes local records and share codes. Share codes are tamper-evident, not cheat-proof, and progression is stored locally rather than on a global server.
+The Prism belongs to that world of major confrontations.
 
----
+It is not enough to arrive.
 
-## VI. The Command Console
+It is not enough to possess a weapon.
 
-The domain has another layer for those willing to look beneath the surface.
+The player must understand the systems they have built around themselves and use them when it matters.
 
-The game includes **44 console commands**.
+Two major bosses.
 
-The console is not simply a decorative interface. It provides a direct way to interact with game systems and inspect or alter supported gameplay behavior.
-
-There is one important distinction: activating cheats flags a run and excludes it from scores and progression.
-
-The rules are not hidden.
-
-The consequences are part of the system.
+Two reminders that the waves were never the entire story.
 
 ---
 
-## VII. A Note from the Archive
+## IV. THE FIVE INSTRUMENTS OF SURVIVAL
 
-This field guide uses narrative language to describe the game's entities and systems. It does not introduce undocumented enemy abilities, hidden lore, or fictional mechanics as established game facts.
+A kingdom may have armies.
 
-The actual world is defined by the code, the implemented behavior, and the experience of playing it.
+The player has an arsenal.
 
-That distinction matters.
+Five weapons define the primary offensive choices of the Domain. Each has its own identity, and each offers a different approach to the chaos.
 
-The domain may be described like a legend, but it was constructed through engineering.
+### PLASMA BOLT
+*The Direct Answer*
+
+Sometimes the battlefield does not require a complicated argument.
+
+It requires a projectile.
+
+Plasma Bolt represents direct offensive action: a weapon whose identity is built around projectile combat.
+
+### VOID SPREAD
+*The Wider Answer*
+
+Not every threat arrives alone.
+
+Void Spread brings a spread-based approach to combat, offering a different way to confront the space occupied by hostile entities.
+
+### CHAIN ZAP
+*The Connected Answer*
+
+The battlefield is rarely a collection of isolated problems.
+
+Chain Zap brings electrical chaining into the arsenal, giving combat another dimension beyond a single direct attack.
+
+### NULL BEAM
+*The Focused Answer*
+
+A beam is a different kind of declaration.
+
+Null Beam gives the player a beam-based offensive option, adding another combat identity to the arsenal.
+
+### CHAOS BOMB
+*The Unrestrained Answer*
+
+And sometimes, subtlety has no place in survival.
+
+Chaos Bomb brings explosive area pressure into the fight.
+
+Five instruments. Five different approaches.
+
+None of them removes the need to think.
 
 ---
 
-> *Five weapons. Nine enemy types. Two major bosses. Countless encounters.*
->
-> *The domain does not care how you arrived.*
->
-> *It only cares whether you can survive.*
+## V. POWER IS EARNED IN FRAGMENTS
 
-**Next archive:** [[Weapons and Combat](https://github.com/flawnlawyer/blades-playground/wiki/Weapons-and-Combat)](Weapons-and-Combat) — a closer examination of the arsenal, combat systems, and the decisions that separate survival from defeat.
+The Domain is not simply a sequence of battles.
+
+It is a progression.
+
+Code fragments are collected. Energy is built. Chaos Mode can be unleashed. Perks are selected, evolved, and combined through synergies. Permanent upgrades and meta shards give individual runs a place within a larger journey.
+
+Achievements record milestones.
+
+Daily seeded runs create repeatable challenges.
+
+The player changes as the journey continues.
+
+And that is the important part: survival is not merely about lasting longer. It is about becoming better equipped to face what comes next.
+
+---
+
+## VI. THE FORBIDDEN CONVENIENCE
+
+There is a command console.
+
+Forty-four commands.
+
+For those who want to interact with the machinery beneath the world, it provides another doorway into the system.
+
+But even here, the Domain has rules.
+
+Cheats flag a run. Flagged runs are excluded from scores and progression.
+
+The system permits experimentation, but it does not pretend that every achievement was earned under the same conditions.
+
+A distinction worth preserving.
+
+---
+
+## VII. THE KINGDOM AND ITS CREATOR
+
+There is something unusual about this world.
+
+It was not assembled by purchasing a collection of assets and connecting them through a commercial game engine.
+
+Its gameplay, weapons, waves, particles, interface, procedural audio, and command systems were constructed directly through code.
+
+Python. Pygame. NumPy.
+
+The systems were made to work together, not merely to look as though they belonged together.
+
+The world has its own combat, progression, sound, visual effects, local records, and challenges. It runs locally. It does not depend on a global leaderboard or a server to preserve its progression.
+
+And behind the entire thing is one developer.
+
+Ayush Ojha.
+
+Not a kingdom of employees. Not a production line of purchased components.
+
+One person building, breaking, testing, correcting, and building again.
+
+The inhabitants of the Domain may be fictional.
+
+The engineering required to put them there was not.
+
+---
+
+## VIII. THE LAST ENTRY
+
+There are nine enemy types.
+
+There are two major bosses.
+
+There are five primary weapons.
+
+There are systems of progression, experimentation, and survival.
+
+But numbers alone cannot explain what makes this world worth remembering.
+
+It is the fact that every encounter belongs to a larger system. That weapons, enemies, upgrades, audio, rendering, and performance were made to coexist inside one creation.
+
+The Domain does not know the name of its creator.
+
+It does not need to.
+
+It was built, tested, challenged, and released into the world.
+
+Version 3.0.0.
+
+Open source. MIT licensed.
+
+And somewhere, another player enters the Domain for the first time.
+
+The first wave begins.
+
+The world wakes up.
+
+**The story continues with whoever survives.**
+
+---
+
+*From the Archives of The Blade's Playground.*
+
+*Non ducor, duco.*
+
+*I am not led. I lead.*
